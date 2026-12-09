@@ -6,7 +6,7 @@ const apiKey = `219010f3`;
 
 searchBtn.addEventListener("click", () => {
   const movieTitle = searchInput.value.trim();
-  fetch(` http://www.omdbapi.com/?s=${movieTitle}&apikey=${apiKey}`)
+  fetch(` https://www.omdbapi.com/?s=${movieTitle}&apikey=${apiKey}`)
     .then((response) => response.json())
     .then((data) => {
       console.log(data);
