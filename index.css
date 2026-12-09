@@ -1,0 +1,223 @@
+
+/* =========================
+   1. GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+  background: #f1f2f5;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+}
+
+/* =========================
+   2. MAIN CONTAINER
+========================= */
+.container {
+  width: min(600px, 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+/* =========================
+   3. HEADER
+========================= */
+.header {
+  min-height: 100px;
+  padding: 35px 25px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 35px;
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.65),
+                    rgba(15, 23, 42, 0.75)),
+    url("move-bcg.jpg");
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.header a {
+  text-decoration: none;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.header a:hover {
+  color: white;
+}
+
+/* =========================
+   4. SEARCH BAR
+========================= */
+input {
+  width: 80%;
+  padding: 12px 15px;
+  outline: none;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #1e293b;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button {
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================
+   5. MOVIE RESULTS CONTAINER
+========================= */
+.display-movie {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  background: #fff;
+}
+
+/* =========================
+   6. INDIVIDUAL MOVIE CARD
+========================= */
+.movie-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  transition: background 0.3s ease;
+}
+
+.movie-card:hover {
+  background: #f8fafc;
+}
+
+/* =========================
+   7. MOVIE POSTER
+========================= */
+.movie-img {
+  width: 70px;
+  min-width: 70px;
+  height: 105px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.movie-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* =========================
+   8. MOVIE INFORMATION
+========================= */
+.movie-info {
+  display: flex;
+  flex-direction: column;
+  padding-top: 5px;
+}
+.movie-info h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+.watchlist-btn {
+  background: transparent;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+  align-self: flex-start;
+  margin: 10px 0;
+}
+.watchlist-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+.movie-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.movie-meta span {
+  text-transform: capitalize;
+}
+/* =========================
+   9. RESPONSIVE DESIGN
+========================= */
+@media (max-width: 500px) {
+  body {
+    padding: 15px 10px;
+  }
+  .header {
+    padding: 25px 18px;
+    min-height: 170px;
+  }
+  .header h1 {
+    font-size: 23px;
+  }
+  .display-movie {
+    padding: 15px;
+    gap: 12px;
+  }
+  .movie-card {
+    gap: 12px;
+  }
+  .movie-img {
+    width: 80px;
+    min-width: 80px;
+    height: 115px;
+  }
+  .movie-info h3 {
+    font-size: 15px;
+  }
+  .movie-meta {
+    gap: 8px;
+  }
+}
